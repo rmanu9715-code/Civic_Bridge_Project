@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: civicbridge-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_NAME
+        value: civicbridge
+      - key: FRONTEND_ORIGIN
+        value: "*"
+      - key: GEMINI_API_KEY
+        sync: false

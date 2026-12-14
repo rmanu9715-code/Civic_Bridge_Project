@@ -1,0 +1,16 @@
+CivicBridge/
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   ├── app.js
+│   └── config.js
+├── backend/
+│   ├── main.py
+│   ├── requirements.txt
+│   └── render.yaml
+├── admin/
+│   ├── index.html
+│   ├── admin.css
+│   └── admin.js
+├── README.md
+└── .gitignore
